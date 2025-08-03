@@ -1,13 +1,12 @@
-import React from 'react'
+import React from 'react';
 
 const Home = () => {
   return (
-    <>
-        <div id="navbar">
-            <Link href="#">Home</Link>
-        </div>
-    </>
-  )
-}
+    <div>
+      <h1>Welcome to the Home Page!</h1>
+      <p>This is the content for your main home page.</p>
+    </div>
+  );
+};
 
-export default Home 
+export default Home;
